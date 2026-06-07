@@ -1,0 +1,12 @@
+{
+    "budget": 1110000000.0,
+    "expenses": [
+        {
+            "id": 1780848907371,
+            "desc": "groceries",
+            "amount": 1200.0,
+            "category": "Shopping",
+            "date": "2026-06-07"
+        }
+    ]
+}
